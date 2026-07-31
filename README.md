@@ -44,7 +44,7 @@ Kumpulan Proof-of-Concept (PoC) security scripts, Web3 automation tools, AI agen
 Available for Open Source Development, Security Audits, Bug Fixes, and Feature Development.
 
 * **Email:** [al7795927@gmail.com](mailto:al7795927@gmail.com)
-* **Telegram:** [@sabodev](https://t.me/sabodev)
+* **Telegram:** [@yusep124](https://t.me/yusep124)
 * **Discord:** `sabo`
 
 ---
