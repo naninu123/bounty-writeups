@@ -1,21 +1,27 @@
-# 💀 SaboLabs Bounty Writeups & PoCs
+# 💀 SaboLabs Security & Open Source Portfolio
 
 [![Security: Audit](https://img.shields.io/badge/Security-Audit-red.svg)](https://github.com/naninu123/bounty-writeups)
 [![Language: Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?logo=solidity&logoColor=white)](https://github.com/naninu123/bounty-writeups)
 [![Language: Rust](https://img.shields.io/badge/Rust-%23000000.svg?logo=rust&logoColor=white)](https://github.com/naninu123/bounty-writeups)
 [![Language: TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?logo=typescript&logoColor=white)](https://github.com/naninu123/bounty-writeups)
 
-Kumpulan tulisan, laporan audit tersanitasi, dan Proof-of-Concept (PoC) script untuk bug bounty (EVM/Soroban/Web2 API).
+Kumpulan Proof-of-Concept (PoC) security scripts, Web3 automation tools, AI agent configurations, dan audit artifacts untuk bug bounty.
 
 ---
 
-## 🎯 Featured Findings
+## 🎯 Proyek Utama (Open-Source Portfolio)
 
-| Target / Protocol | Severity | Vulnerability Type | PoC/Report Link | Status |
-|-------------------|----------|--------------------|-----------------|--------|
-| **SafeTrust Reconciliation** | `High` | SQL injection bypass in chunk loop logic | [PoC & Fix Analysis](./writeups/safetrust-reconciliation-bypass.md) | ✅ Fixed |
-| **TokenGo Key Farmer** | `Medium` | Unauthenticated token refresh race condition | [Race PoC](./writeups/tokengo-unauth-refresh.md) | ✅ Resolved |
-| **Stellar Escrow Contract** | `Medium` | Rounding error in fee deduction logic | [Soroban PoC](./writeups/stellar-escrow-fee-rounding.md) | ✅ Disclosed |
+1. **Bug Bounty Tools & Security Scripts**
+   - Sanitized PoC & bypass reports di folder `./writeups`
+   - Custom test runner & target validator automation
+
+2. **Web3 / Blockchain Automation**
+   - Integrasi DeFi smart contract wrappers
+   - Automaed wallet setup & event scanners
+
+3. **AI Agent Tooling**
+   - Model Context Protocol (MCP) server endpoints & helper tools
+   - Security configurations untuk runtime agents
 
 ---
 
@@ -33,11 +39,13 @@ Kumpulan tulisan, laporan audit tersanitasi, dan Proof-of-Concept (PoC) script u
 
 ---
 
-## 📦 Security Tools in Use
+## 📦 Contact & Inquiries
 
-- **Foundry / Hardhat** for EVM unit testing and fuzzing
-- **Soroban CLI & SDK** for Stellar contract verification
-- **Playwright / Camofox** for advanced web penetration testing & automation
+Available for Open Source Development, Security Audits, Bug Fixes, and Feature Development.
+
+* **Email:** [al7795927@gmail.com](mailto:al7795927@gmail.com)
+* **Telegram:** [@sabodev](https://t.me/sabodev)
+* **Discord:** `sabo`
 
 ---
 *⚡ Operated by SaboLabs Security · 2026 ⚡*
